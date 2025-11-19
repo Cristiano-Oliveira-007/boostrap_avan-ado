@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <link rel="stylesheet" href="./main.css">
+
+</head>
+<body>
+
+        <header>
+            <div class="container">
+                <H1>Boostrap Prática</H1>
+            </div>
+        </header>
+
+        <div class="container">
+            <div class="carousel slide" id="carousel-img" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <!-- Conteúdo carousel -->
+                    <div class="carousel-item active">
+                        <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2014/09/07/22/34/car-race-438467_1280.jpg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2022/07/04/10/46/vintage-car-7300881_1280.jpg" alt="">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2016/12/03/18/57/car-1880381_1280.jpg" alt="">
+                    </div>
+
+                    <button data-bs-target="#carousel-img" class="carousel-control-prev" type="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button data-bs-target="#carousel-img" class="carousel-control-next" type="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carousel-img" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#carousel-img" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carousel-img" data-bs-slide-to="2"></button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row gy-4"><!-- gy-4 adiciona espaçamento vertical entre as linhas -->
+                
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Imagem do card">
+                        <div class="card-body">
+                            <h5 class="card-title">Título do Card</h5>
+                            <p class="card-text">Este é um card simples usando Bootstrap.</p>
+                            <a href="#" class="btn btn-primary">Ver mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Imagem do card">
+                        <div class="card-body">
+                            <h5 class="card-title">Título do Card</h5>
+                            <p class="card-text">Este é um card simples usando Bootstrap.</p>
+                            <a href="#" class="btn btn-primary">Ver mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Imagem do card">
+                        <div class="card-body">
+                            <h5 class="card-title">Título do Card</h5>
+                            <p class="card-text">Este é um card simples usando Bootstrap.</p>
+                            <a href="#" class="btn btn-primary">Ver mais</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+    <script src="./lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
